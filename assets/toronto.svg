@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="352" viewBox="0 0 320 88" shape-rendering="crispEdges" role="img" aria-labelledby="title desc">
+  <title id="title">&gt; hello, terry</title>
+  <desc id="desc">A terminal prompt over Toronto’s pixel skyline at sunset, with the CN Tower and a shooting star.</desc>
+  <defs>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#151438"/>
+      <stop offset=".39" stop-color="#564693"/>
+      <stop offset=".64" stop-color="#c57da3"/>
+      <stop offset=".8" stop-color="#ffb184"/>
+    </linearGradient>
+    <g id="prompt" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="17.76" font-weight="700">
+      <text x="16" y="38.6" fill="currentColor">&gt;</text>
+      <text x="35.5" y="38.6" letter-spacing="-.95" textLength="116.5" lengthAdjust="spacingAndGlyphs">hello, terry</text>
+      <rect x="154" y="23.7" width="9" height="16.5"/>
+    </g>
+    <g id="ty-spark"><path fill="#fff6c7" d="M0 -2H1V0H3V1H1V3H0V1H-2V0H0Z"/></g>
+    <g id="ty-bld">
+      <path fill="#302354" d="M0 0H12V55H0Z"/>
+      <path fill="#56376d" d="M0 0H4V55H0Z"/>
+      <path fill="#ffa58b" d="M1 2H3V3H1ZM1 5H3V6H1ZM1 8H3V9H1ZM1 14H3V15H1ZM1 17H3V18H1ZM1 23H3V24H1ZM1 32H3V33H1Z"/>
+      <path fill="#947590" d="M5 2H7V3H5ZM9 2H11V3H9ZM5 8H7V9H5ZM9 5H11V6H9ZM5 11H7V12H5ZM9 11H11V12H9ZM5 17H7V18H5ZM5 20H7V21H5ZM9 17H11V18H9ZM5 26H7V27H5ZM9 23H11V24H9Z"/>
+    </g>
+    <pattern id="ty-window" x="0" y="0" width="9" height="11" patternUnits="userSpaceOnUse">
+      <path fill="#bd7f9b" d="M0 0H2V1H0ZM4 6H6V7H4ZM0 3H2V4H0Z"/>
+      <path fill="#ffc277" d="M0 6H2V7H0ZM4 0H6V1H4ZM4 9H6V10H4Z"/>
+    </pattern>
+    <clipPath id="ty-sundisk"><path d="M161 21H239V44H161ZM161 45H239V48H161ZM161 50H239V52H161ZM161 54H239V56H161ZM161 59H239V60H161Z"/></clipPath>
+    <linearGradient id="ty-sunstroke" x2="0" y2="1"><stop stop-color="#fff7bd"/><stop offset="1" stop-color="#ffac6f"/></linearGradient>
+  </defs>
+
+  <rect width="320" height="88" fill="url(#dusk)"/>
+  <path fill="#ffebce" d="M12 8h1v1h-1zM54 19h1v1h-1zM112 7h1v1h-1zM118 18h1v1h-1zM129 32h1v1h-1zM153 13h1v1h-1zM22 44h1v1h-1zM175 21h1v1h-1zM201 12h1v1h-1zM237 9h1v1h-1zM266 22h1v1h-1zM267 15h1v1h-1zM284 24h1v1h-1zM306 7h1v1h-1zM314 17h1v1h-1zM91 17h1v1h-1z"/>
+  <use href="#ty-spark" x="35" y="14"/>
+  <use href="#ty-spark" x="135" y="10"/>
+  <use href="#ty-spark" x="223" y="17"/>
+  <use href="#ty-spark" x="284" y="9"/>
+  <path fill="#efb2c7" opacity=".65" transform="translate(18 -9)" d="M138 33H141V31H145V29H149V27H153V25H157V24H160V23H162V24H160V25H157V27H153V29H149V31H145V33H141V34H138Z"/>
+  <use href="#ty-spark" x="156" y="25"/>
+  <g clip-path="url(#ty-sundisk)">
+    <path fill="url(#ty-sunstroke)" d="M194 26H205V27H208V28H210V29H212V30H214V32H216V34H218V37H219V40H220V44H221V51H220V55H219V59H218V61H181V58H180V55H179V51H178V44H179V40H180V37H181V34H183V32H185V30H187V29H189V28H191V27H194Z"/>
+  </g>
+  <path fill="#ffc092" opacity=".58" d="M0 49H16V48H42V49H50V50H0ZM55 51H91V52H55ZM96 46H102V45H110V44H128V46H154V47H96ZM134 50H175V51H134ZM261 32H268V30H272V28H276V29H279V31H292V33H261ZM275 36H303V37H275ZM227 40H248V41H227Z"/>
+  <path fill="#89618d" d="M0 54H9V57H20V53H27V58H32V62H42V56H46V53H48V56H52V61H58V55H70V63H76V58H83V54H87V57H93V62H103V60H111V55H128V57H136V53H140V55H153V61H159V55H166V45H168V44H173V45H175V57H181V64H188V59H194V54H202V56H212V49H220V57H228V61H236V54H250V47H259V58H265V54H271V49H284V60H292V48H300V40H307V53H312V44H320V88H0Z"/>
+  <path fill="#5c407c" d="M0 58H12V67H24V64H34V61H40V64H59V60H66V68H77V64H97V75H116V61H123V59H137V66H146V57H154V51H161V65H178V58H184V65H199V60H207V63H222V45H232V68H258V61H271V43H276V53H290V60H309V52H320V88H0Z"/>
+  <g fill="#251b47">
+    <path d="M247 6H248V17H249V27H250V33H253V34H255V36H257V39H255V41H252V43H250V54H251V61H252V68H254V77H241V68H243V61H244V54H245V43H243V41H240V39H238V36H240V34H242V33H245V27H246V17H247Z"/>
+    <path fill="#fa9197" d="M247 5H248V7H247ZM246 19H247V26H246ZM243 33H252V34H243ZM238 36H256V37H238ZM240 39H253V40H240ZM245 43H246V52H245ZM244 54H245V61H244ZM243 61H244V68H243Z"/>
+    <path fill="#ffce86" d="M240 37H242V38H240ZM243 37H245V38H243ZM246 37H248V38H246ZM249 37H251V38H249ZM252 37H254V38H252Z"/>
+  </g>
+  <use href="#ty-bld" x="4" y="62"/>
+  <use href="#ty-bld" x="41" y="68"/>
+  <use href="#ty-bld" x="63" y="60"/>
+  <use href="#ty-bld" x="98" y="69"/>
+  <use href="#ty-bld" x="136" y="58"/>
+  <use href="#ty-bld" x="166" y="53"/>
+  <use href="#ty-bld" x="197" y="63"/>
+  <use href="#ty-bld" x="216" y="48"/>
+  <use href="#ty-bld" x="231" y="58"/>
+  <use href="#ty-bld" x="260" y="51"/>
+  <use href="#ty-bld" x="286" y="43"/>
+  <use href="#ty-bld" x="307" y="56"/>
+  <path fill="#211b3e" d="M0 72H23V65H35V72H55V68H62V74H80V61H84V60H90V61H95V77H113V66H123V75H146V65H159V75H174V60H186V74H202V66H215V73H224V64H235V74H250V68H256V63H260V71H272V54H284V70H294V57H305V75H320V88H0Z"/>
+  <path fill="url(#ty-window)" d="M25 66H34V74H25ZM81 63H92V81H81ZM114 69H122V80H114ZM147 66H158V77H147ZM175 61H185V84H175ZM204 67H213V83H204ZM225 65H234V79H225ZM273 55H283V74H273ZM295 59H304V79H295Z"/>
+  <path fill="#14132e" d="M0 79H11V76H17V77H31V82H42V75H58V78H69V84H91V79H102V81H122V77H135V72H139V73H141V80H158V76H166V81H186V73H196V77H210V82H223V76H238V78H255V74H272V77H282V71H292V82H300V73H316V70H320V88H0Z"/>
+  <path fill="#da888a" d="M9 81H18V82H9ZM37 83H39V84H37ZM44 77H46V78H44ZM48 77H50V78H48ZM116 84H127V85H116ZM161 80H163V81H161ZM216 83H221V84H216ZM263 77H268V78H263ZM304 79H308V80H304Z"/>
+  <use href="#prompt" x="1" y="1.1" fill="#281b48" color="#281b48"/>
+  <use href="#prompt" fill="#fff8e4" color="#ffce8a"/>
+</svg>
